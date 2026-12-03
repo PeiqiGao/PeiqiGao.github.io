@@ -466,7 +466,7 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/PeiqiGao# your GitHub user name", "_blank");
+          window.open("https://github.com/PeiqiGao", "_blank");
         },
       },{
         id: 'social-linkedin',
@@ -474,6 +474,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/peiqi-gao-502319289", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=_Low23IAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
